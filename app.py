@@ -5,7 +5,7 @@ app = Flask(__name__)
 @app.route('/')
 def home():
     return jsonify({
-        "message": "Hello from Flask CI/CD!",
+        "message": "Helloo from Flask CI/CD!",
         "status": "running"
     })
 
